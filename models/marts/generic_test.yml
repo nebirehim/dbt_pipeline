@@ -13,3 +13,7 @@ models:
         tests:
           - accepted_values:
               values: ['P', 'O', 'F']
+      - name: net_item_sales_amount
+        description: Total item sales after discounts, calculated as gross item sales plus the signed discount amount.
+        tests:
+          - not_null
